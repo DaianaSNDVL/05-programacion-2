@@ -228,3 +228,13 @@ MARTINEZ Maximiliano Nahuel - 36732 - mnahuelmartinez
 EZQUIVEL David - 36707 - Davidesquivel-BSSO
 
 LENCINA Mauro Elìas - 37100 - maurolencina
+
+### TUP13 - Grupo 9
+
+DE LA TORRE Magdalena Regina - 36863 - Magdlt
+
+SANDOVAL Daiana Jimena - 36185 - DaianaSNDVL
+
+MARTINEZ PANIAGUA Milagros - 36733 - miliMartinezz
+
+VISCUBI Danilo Luis - 37104 - daniloviscubi
